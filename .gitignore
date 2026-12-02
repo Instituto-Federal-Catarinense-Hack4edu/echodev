@@ -63,3 +63,35 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# LaTeX files
+latex/*.aux
+latex/*.bbl
+latex/*.blg
+latex/*.idx
+latex/*.ilg
+latex/*.ind
+latex/*.log
+latex/*.lof
+latex/*.lot
+latex/*.out
+latex/*.toc
+latex/*.glg
+latex/*.glo
+latex/*.gls
+latex/*.ist
+latex/*.ist
+latex/*.snm
+latex/*.nav
+latex/*.vrb
+latex/*.synctex.gz
+latex/*.pdf
+latex/*.dvi
+latex/*.ps
+latex/*.listing
+latex/*.upa
+latex/*.upb
+latex/*.tdo
+latex/build/
+latex/auto/
+latex/_minted*/
