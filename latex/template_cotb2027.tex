@@ -294,12 +294,8 @@
 %% resultados esperados ou preliminares.
 %% =====================================================================
 \begin{abstract}
-[Write here a concise abstract (up to approximately 250 words)
-describing the problem addressed, the objective of the work, the
-methodology employed, the main results obtained, and the
-contribution of the study. For an Extended Abstract, indicate that
-the work is in progress and highlight expected or preliminary
-results.]
+Programming lessons depend on the teacher's speech, which mixes Portuguese with English technical jargon. Speech recognition often mistranscribes this jargon, and students who are non-native English speakers, deaf or hard of hearing, or need more time to process speech often lose track without asking. This paper presents EchoDev, an open-source web system that turns the teacher's speech into live captions on students' phones. Programming terms are highlighted, corrected against a dictionary of 86 terms, and explained on tap at three levels of depth, in Portuguese or Spanish. Students can reread the caption at their own pace and anonymously signal whether an explanation helped; the teacher sees only aggregated feedback from at least three students. Generative AI is kept out of the live path: speech recognition, term correction and translation run in the teacher's browser, and a large language model is used only after class to draft a summary, a quiz and a glossary of new terms. These materials reach students only after teacher approval, and approved terms extend the dictionary for later lessons. Privacy is built in by design, following the Brazilian data protection law (LGPD): audio is never recorded, transcripts are deleted after 24 hours, and the teacher never sees student identities. We describe the architecture and design decisions and report a preliminary evaluation: automated tests, an end-to-end run of a full lesson on the production infrastructure, and an exploratory survey in which 7 of 10 students said such a tool would help them considerably. Evaluation in
+real classrooms is in progress.
 \end{abstract}
 
 %% =====================================================================
@@ -307,7 +303,7 @@ results.]
 %% OBRIGATORIO EM INGLES para todos os trabalhos, independentemente
 %% do idioma do artigo.
 %% =====================================================================
-\keywords{[Keyword 1], [Keyword 2], [Keyword 3], [Keyword 4]}
+\keywords{live captioning, programming education, accessibility,technical vocabulary, speech recognition, generative AI, privacy by design}
 
 \maketitle
 
@@ -462,11 +458,6 @@ métodos avaliados.
 %% - Multiplas referencias em uma unica citacao, separadas por
 %%   virgula: \cite{kalman1960, haykin2014}
 %% ---------------------------------------------------------------
-Estudos anteriores mostraram resultados relevantes para o problema
-abordado~\cite{kalman1960, haykin2014}. Cada referência citada no
-texto DEVE constar na lista de referências ao final do artigo, e
-vice-versa: toda referência listada deve ser citada pelo menos uma
-vez no corpo do texto.
 
 [Texto de discussão...]
 
