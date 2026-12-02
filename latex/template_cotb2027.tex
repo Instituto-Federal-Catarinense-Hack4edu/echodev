@@ -324,7 +324,18 @@ results.]
 %% motivacao, os objetivos do trabalho e a organizacao do artigo.
 %% =====================================================================
 \section{Introdução}
-[Texto da introdução...]
+
+Aulas de programação dependem da fala do professor: ele explica conceitos, narra o que digita e comenta erros enquanto a turma acompanha. Esse canal único não é igual para todos. A terminologia da área vem do inglês e surge, no meio de frases em português, com pronúncias variadas (commit, push, useState). Em um survey com 840 respostas de 86 países, \citet{Guo2018} mostrou que falantes não nativos de inglês enfrentam barreiras de comunicação técnica por escuta e fala, relatadas por 24\% dos respondentes não nativos. Para estudantes surdos o quadro é mais agudo: no GOLI, um estudante surdo de curso técnico em informática teve dificuldade com termos como "gateway", "chave primária" e "protocolo", e as intérpretes relataram que vários sinais da área não existem em Libras \cite{Santos2024}. Conceição et al. \cite{Conceição2026} acrescentam que o vocabulário da Computação deriva do inglês e traz ambiguidades ("nuvem", "campo", "terminal"), o que exige preparo prévio de professores e intérpretes.
+
+Legendas ao vivo são a resposta mais direta e beneficiam o público em geral \cite{Gernsbacher2015}, mas sozinhas não bastam. Em sala, a leitura é mais lenta que a escuta, e estudantes surdos ou com deficiência auditiva ficam para trás, sobretudo quando a fala se alterna com referências visuais \cite{Lasecki2014}. O reconhecimento automático de fala (ASR) também tem dificuldade com vocabulário especializado, inclusive em contextos acadêmicos, o que motivou métodos que usam jargões ou slides como contexto \cite{Sinhamahapatra2025, Nguyen2024}.
+
+Destacar palavras-chave nas legendas é uma alternativa estudada. Usuários surdos ou com deficiência auditiva preferiram que de 5\% a 15\% das palavras fossem sublinhadas e, com 30 participantes, legendas com destaque foram avaliadas como mais fáceis de ler e acompanhar, com menor carga percebida \cite{Kafle2019}. Para aprendizes de língua (n = 49), o destaque sincronizado foi o preferido para aprender, mas distrativo demais para o uso cotidiano \cite{Draxler2023}. Marcar a última palavra lida melhorou em 14,6\% as notas de compreensão, contra 7,3\% com pausa das legendas, em estudos com 15 e 10 estudantes \cite{Lasecki2014}. Isso sugere destaque esparso e controle do ritmo pelo próprio estudante.
+
+Há ainda o silêncio da turma. Entre 417 universitários, mais da metade disse nunca perguntar nem responder em disciplinas grandes de ciências, e o medo de avaliação negativa foi o fator principal na decisão de responder \cite{Nadile2021}. Em outro levantamento, 41\% de 137 estudantes se disseram desconfortáveis para perguntar, e 93\% desses prefeririam o anonimato \cite{Montgomery2019}. O AskNow responde a isso com um modelo de linguagem: transcreve a aula e responde, durante a aula, às perguntas dos estudantes; em três disciplinas de computação (117 estudantes), reduziu o tempo percebido para resolver dúvidas \cite{Zhu2025}. As respostas são geradas ao vivo, e cada docente avaliou 100 respostas amostradas \cite{Zhu2025}.
+
+Esses trabalhos atacam obstáculos isolados. Entre os que revisamos, nenhum reúne em um só sistema, em português, (i) legendas ao vivo com termos de programação destacados e corrigidos por dicionário, (ii) explicações curtas sob demanda, (iii) sinalização anônima de dúvidas devolvida ao professor só de forma agregada e (iv) material pós-aula revisado pelo professor.
+
+Este artigo apresenta o EchoDev, que busca preencher essa lacuna. Suas contribuições são: (i) o projeto do sistema, com cada decisão ligada às evidências acima; (ii) uma arquitetura em que a IA generativa fica fora do caminho ao vivo e só atua depois da aula, sob aprovação do professor; (iii) privacidade desde a concepção (áudio nunca gravado, transcrição apagada em 24 horas, professor sem acesso a identidades), relevante porque parte do público pode ser menor de idade e a LGPD exige que o tratamento de dados de crianças e adolescentes seja feito em seu melhor interesse (art. 14) \cite{LGPD2018}.
 
 
 %% =====================================================================
@@ -534,28 +545,29 @@ foi utilizada na elaboração deste trabalho."]
 %% pelas referencias reais do seu trabalho.
 %% =====================================================================
 \bibliographystyle{ACM-Reference-Format}
-\begin{thebibliography}{99}
+\bibliography{references}
+% \begin{thebibliography}{99}
 
-%% Exemplo: livro
-\bibitem{haykin2014}
-S. Haykin. 2014. \textit{Adaptive Filter Theory} (5th ed.). Prentice Hall, Upper Saddle River.
+% %% Exemplo: livro
+% \bibitem{haykin2014}
+% S. Haykin. 2014. \textit{Adaptive Filter Theory} (5th ed.). Prentice Hall, Upper Saddle River.
 
-%% Exemplo: artigo de periodico (journal)
-\bibitem{kalman1960}
-R. E. Kalman. 1960. A New Approach to Linear Filtering and Prediction Problems. \textit{Journal of Basic Engineering} 82, 1 (1960), 35--45.
+% %% Exemplo: artigo de periodico (journal)
+% \bibitem{kalman1960}
+% R. E. Kalman. 1960. A New Approach to Linear Filtering and Prediction Problems. \textit{Journal of Basic Engineering} 82, 1 (1960), 35--45.
 
-%% Exemplo: artigo publicado em anais de evento/conferencia
-\bibitem{exemplo_evento}
-A. B. Silva, C. D. Souza. 2026. Título do Trabalho Apresentado no Evento. In \textit{Anais do XVII Computer on the Beach}. Balneário Camboriú, SC, 100--108.
+% %% Exemplo: artigo publicado em anais de evento/conferencia
+% \bibitem{exemplo_evento}
+% A. B. Silva, C. D. Souza. 2026. Título do Trabalho Apresentado no Evento. In \textit{Anais do XVII Computer on the Beach}. Balneário Camboriú, SC, 100--108.
 
-%% Exemplo: tese ou dissertacao
-\bibitem{exemplo_tese}
-E. F. Oliveira. 2025. \textit{Título da Tese ou Dissertação}. Tese de Doutorado. Nome da Universidade.
+% %% Exemplo: tese ou dissertacao
+% \bibitem{exemplo_tese}
+% E. F. Oliveira. 2025. \textit{Título da Tese ou Dissertação}. Tese de Doutorado. Nome da Universidade.
 
-%% Exemplo: pagina web / recurso online (incluir data de acesso quando aplicavel)
-\bibitem{exemplo_web}
-World Health Organization. 2019. Epilepsy: Key Facts. \url{https://www.who.int/news-room/fact-sheets/detail/epilepsy}. Acesso em: 20 ago. 2026.
+% %% Exemplo: pagina web / recurso online (incluir data de acesso quando aplicavel)
+% \bibitem{exemplo_web}
+% World Health Organization. 2019. Epilepsy: Key Facts. \url{https://www.who.int/news-room/fact-sheets/detail/epilepsy}. Acesso em: 20 ago. 2026.
 
-\end{thebibliography}
+% \end{thebibliography}
 
 \end{document}

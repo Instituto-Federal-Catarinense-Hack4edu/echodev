@@ -1,0 +1,261 @@
+%%% -*-BibTeX-*-
+%%% Do NOT edit. File created by BibTeX with style
+%%% ACM-Reference-Format-Journals [18-Jan-2012].
+
+\begin{thebibliography}{13}
+
+%%% ====================================================================
+%%% NOTE TO THE USER: you can override these defaults by providing
+%%% customized versions of any of these macros before the \bibliography
+%%% command.  Each of them MUST provide its own final punctuation,
+%%% except for \shownote{}, \showDOI{}, and \showURL{}.  The latter two
+%%% do not use final punctuation, in order to avoid confusing it with
+%%% the Web address.
+%%%
+%%% To suppress output of a particular field, define its macro to expand
+%%% to an empty string, or better, \unskip, like this:
+%%%
+%%% \newcommand{\showDOI}[1]{\unskip}   % LaTeX syntax
+%%%
+%%% \def \showDOI #1{\unskip}           % plain TeX syntax
+%%%
+%%% ====================================================================
+
+\ifx \showCODEN    \undefined \def \showCODEN     #1{\unskip}     \fi
+\ifx \showDOI      \undefined \def \showDOI       #1{#1}\fi
+\ifx \showISBNx    \undefined \def \showISBNx     #1{\unskip}     \fi
+\ifx \showISBNxiii \undefined \def \showISBNxiii  #1{\unskip}     \fi
+\ifx \showISSN     \undefined \def \showISSN      #1{\unskip}     \fi
+\ifx \showLCCN     \undefined \def \showLCCN      #1{\unskip}     \fi
+\ifx \shownote     \undefined \def \shownote      #1{#1}          \fi
+\ifx \showarticletitle \undefined \def \showarticletitle #1{#1}   \fi
+\ifx \showURL      \undefined \def \showURL       {\relax}        \fi
+% The following commands are used for tagged output and should be
+% invisible to TeX
+\providecommand\bibfield[2]{#2}
+\providecommand\bibinfo[2]{#2}
+\providecommand\natexlab[1]{#1}
+\providecommand\showeprint[2][]{arXiv:#2}
+
+\bibitem[Brasil(2018)]%
+        {LGPD2018}
+\bibfield{author}{\bibinfo{person}{Brasil}.} \bibinfo{year}{2018}\natexlab{}.
+\newblock \bibinfo{title}{{Lei n\textordmasculine\ 13.709, de 14 de agosto de
+  2018. Lei Geral de Prote\c{c}\~ao de Dados Pessoais (LGPD)}}.
+\newblock \bibinfo{howpublished}{Di\'ario Oficial da Uni\~ao}.
+\newblock
+\urldef\tempurl%
+\url{https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Conceição et~al\mbox{.}(2026)]%
+        {Conceição2026}
+\bibfield{author}{\bibinfo{person}{Bárbara Conceição},
+  \bibinfo{person}{Laura García}, {and} \bibinfo{person}{Tanya~Amara Felipe}.}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \showarticletitle{Reflexões em prol do acesso pleno e da
+  permanência de estudantes surdos em cursos de Computação}. In
+  \bibinfo{booktitle}{\emph{Anais do VI Simpósio Brasileiro de Educação em
+  Computação}} (Campo Grande/MS). \bibinfo{publisher}{SBC},
+  \bibinfo{address}{Porto Alegre, RS, Brasil}, \bibinfo{pages}{899--912}.
+\newblock
+\showISSN{3086-0733}
+\urldef\tempurl%
+\url{https://doi.org/10.5753/educomp.2026.18796}
+\showDOI{\tempurl}
+
+
+\bibitem[Draxler et~al\mbox{.}(2023)]%
+        {Draxler2023}
+\bibfield{author}{\bibinfo{person}{Fiona Draxler}, \bibinfo{person}{Henrike
+  Weingärtner}, \bibinfo{person}{Maximiliane Windl}, \bibinfo{person}{Albrecht
+  Schmidt}, {and} \bibinfo{person}{Lewis Chuang}.}
+  \bibinfo{year}{2023}\natexlab{}.
+\newblock \bibinfo{title}{Useful but Distracting: Keyword Highlights and
+  Time-Synchronization in Captions for Language Learning}.
+\newblock
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.48550/arXiv.2307.05870}
+\showDOI{\tempurl}
+
+
+\bibitem[Gernsbacher(2015)]%
+        {Gernsbacher2015}
+\bibfield{author}{\bibinfo{person}{Morton Gernsbacher}.}
+  \bibinfo{year}{2015}\natexlab{}.
+\newblock \showarticletitle{Video Captions Benefit Everyone}.
+\newblock \bibinfo{journal}{\emph{Policy Insights from the Behavioral and Brain
+  Sciences}}  \bibinfo{volume}{2} (\bibinfo{date}{10} \bibinfo{year}{2015}),
+  \bibinfo{pages}{195--202}.
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.1177/2372732215602130}
+\showDOI{\tempurl}
+
+
+\bibitem[Guo(2018)]%
+        {Guo2018}
+\bibfield{author}{\bibinfo{person}{Philip Guo}.}
+  \bibinfo{year}{2018}\natexlab{}.
+\newblock \showarticletitle{Non-Native English Speakers Learning Computer
+  Programming: Barriers, Desires, and Design Opportunities}.
+  \bibinfo{pages}{1--14}.
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.1145/3173574.3173970}
+\showDOI{\tempurl}
+
+
+\bibitem[Kafle et~al\mbox{.}(2019)]%
+        {Kafle2019}
+\bibfield{author}{\bibinfo{person}{Sushant Kafle}, \bibinfo{person}{Peter
+  Yeung}, {and} \bibinfo{person}{Matt Huenerfauth}.}
+  \bibinfo{year}{2019}\natexlab{}.
+\newblock \showarticletitle{Evaluating the Benefit of Highlighting Key Words in
+  Captions for People who are Deaf or Hard of Hearing}. In
+  \bibinfo{booktitle}{\emph{Proceedings of the 21st International ACM SIGACCESS
+  Conference on Computers and Accessibility}} (Pittsburgh, PA, USA)
+  \emph{(\bibinfo{series}{ASSETS '19})}. \bibinfo{publisher}{Association for
+  Computing Machinery}, \bibinfo{address}{New York, NY, USA},
+  \bibinfo{pages}{43–55}.
+\newblock
+\showISBNx{9781450366762}
+\urldef\tempurl%
+\url{https://doi.org/10.1145/3308561.3353781}
+\showDOI{\tempurl}
+
+
+\bibitem[Lasecki et~al\mbox{.}(2014)]%
+        {Lasecki2014}
+\bibfield{author}{\bibinfo{person}{Walter~S. Lasecki}, \bibinfo{person}{Raja
+  Kushalnagar}, {and} \bibinfo{person}{Jeffrey~P. Bigham}.}
+  \bibinfo{year}{2014}\natexlab{}.
+\newblock \showarticletitle{Helping students keep up with real-time captions by
+  pausing and highlighting}. In \bibinfo{booktitle}{\emph{Proceedings of the
+  11th Web for All Conference}} (Seoul, Korea) \emph{(\bibinfo{series}{W4A
+  '14})}. \bibinfo{publisher}{Association for Computing Machinery},
+  \bibinfo{address}{New York, NY, USA}, Article \bibinfo{articleno}{39},
+  \bibinfo{numpages}{8}~pages.
+\newblock
+\showISBNx{9781450326513}
+\urldef\tempurl%
+\url{https://doi.org/10.1145/2596695.2596701}
+\showDOI{\tempurl}
+
+
+\bibitem[Montgomery et~al\mbox{.}(2019)]%
+        {Montgomery2019}
+\bibfield{author}{\bibinfo{person}{Lloyd Montgomery}, \bibinfo{person}{Guy
+  Evans}, \bibinfo{person}{Francis Harrison}, {and} \bibinfo{person}{Daniela
+  Damian}.} \bibinfo{year}{2019}\natexlab{}.
+\newblock \bibinfo{title}{Towards a Live Anonymous Question Queue To Address
+  Student Apprehension}.
+\newblock
+\newblock
+\showeprint[arxiv]{1901.01061}~[cs.CY]
+\urldef\tempurl%
+\url{https://arxiv.org/abs/1901.01061}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Nadile et~al\mbox{.}(2021)]%
+        {Nadile2021}
+\bibfield{author}{\bibinfo{person}{Erika~M. Nadile}, \bibinfo{person}{Emilie
+  Alfonso}, \bibinfo{person}{Briana~Michelle Barreiros},
+  \bibinfo{person}{William~D. Bevan-Thomas}, \bibinfo{person}{Sara~E.
+  Brownell}, \bibinfo{person}{Megan~R. Chin}, \bibinfo{person}{Isabella
+  Ferreira}, \bibinfo{person}{Sariah~A. Ford}, \bibinfo{person}{Logan~E. Gin},
+  \bibinfo{person}{Jomaries~O. Gomez-Rosado}, \bibinfo{person}{George Gooding},
+  \bibinfo{person}{Alyssa Heiden}, \bibinfo{person}{Airyn~E. Hutt},
+  \bibinfo{person}{Meagan~L. King}, \bibinfo{person}{Shannon~G. Perez},
+  \bibinfo{person}{Yasiel~I. Rivera~Camacho}, \bibinfo{person}{Flor Salcedo},
+  \bibinfo{person}{Christopher~F. Sellas}, \bibinfo{person}{Krystian~A. Sinda},
+  \bibinfo{person}{Katherine~N. Stahlhut}, \bibinfo{person}{Michelle~D.
+  Stephens}, \bibinfo{person}{Nicholas~J. Wiesenthal},
+  \bibinfo{person}{Keonti~D. Williams}, \bibinfo{person}{Yi Zheng}, {and}
+  \bibinfo{person}{Katelyn~M. Cooper}.} \bibinfo{year}{2021}\natexlab{}.
+\newblock \showarticletitle{Call on me! Undergraduates’ perceptions of
+  voluntarily asking and answering questions in front of large-enrollment
+  science classes}.
+\newblock \bibinfo{journal}{\emph{PLOS ONE}} \bibinfo{volume}{16},
+  \bibinfo{number}{1} (\bibinfo{date}{01} \bibinfo{year}{2021}),
+  \bibinfo{pages}{1--23}.
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.1371/journal.pone.0243731}
+\showDOI{\tempurl}
+
+
+\bibitem[Nguyen et~al\mbox{.}(2024)]%
+        {Nguyen2024}
+\bibfield{author}{\bibinfo{person}{Minh-Tien Nguyen},
+  \bibinfo{person}{Dat~Phuoc Nguyen}, \bibinfo{person}{Tuan-Hai Luu},
+  \bibinfo{person}{Xuan-Quang Nguyen}, \bibinfo{person}{Tung-Duong Nguyen},
+  {and} \bibinfo{person}{Jeff Yang}.} \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{Improving Speech Recognition with Jargon
+  Injection}. In \bibinfo{booktitle}{\emph{Proceedings of the 25th Annual
+  Meeting of the Special Interest Group on Discourse and Dialogue}},
+  \bibfield{editor}{\bibinfo{person}{Tatsuya Kawahara}, \bibinfo{person}{Vera
+  Demberg}, \bibinfo{person}{Stefan Ultes}, \bibinfo{person}{Koji Inoue},
+  \bibinfo{person}{Shikib Mehri}, \bibinfo{person}{David Howcroft}, {and}
+  \bibinfo{person}{Kazunori Komatani}} (Eds.). \bibinfo{publisher}{Association
+  for Computational Linguistics}, \bibinfo{address}{Kyoto, Japan},
+  \bibinfo{pages}{490--499}.
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.18653/v1/2024.sigdial-1.42}
+\showDOI{\tempurl}
+
+
+\bibitem[Paiva et~al\mbox{.}(2024)]%
+        {Santos2024}
+\bibfield{author}{\bibinfo{person}{Fábio Paiva}, \bibinfo{person}{Álvaro
+  Silva}, \bibinfo{person}{Diego Pereira}, \bibinfo{person}{Valério Medeiros},
+  \bibinfo{person}{Vitor Santos}, {and} \bibinfo{person}{Rickson Soares}.}
+  \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{Glossário Online em Libras para Informática como
+  uma estratégia para aprendizagem de termos técnicos}. In
+  \bibinfo{booktitle}{\emph{Anais do XI Encontro Nacional de Computação dos
+  Institutos Federais}} (Brasília/DF). \bibinfo{publisher}{SBC},
+  \bibinfo{address}{Porto Alegre, RS, Brasil}, \bibinfo{pages}{10--17}.
+\newblock
+\showISSN{2763-8766}
+\urldef\tempurl%
+\url{https://doi.org/10.5753/encompif.2024.2295}
+\showDOI{\tempurl}
+
+
+\bibitem[Sinhamahapatra and Niehues(2025)]%
+        {Sinhamahapatra2025}
+\bibfield{author}{\bibinfo{person}{Supriti Sinhamahapatra} {and}
+  \bibinfo{person}{Jan Niehues}.} \bibinfo{year}{2025}\natexlab{}.
+\newblock \bibinfo{title}{Do Slides Help? Multi-modal Context for Automatic
+  Transcription of Conference Talks}.
+\newblock
+\newblock
+\showeprint[arxiv]{2510.13979}~[cs.AI]
+\urldef\tempurl%
+\url{https://arxiv.org/abs/2510.13979}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Zhu et~al\mbox{.}(2025)]%
+        {Zhu2025}
+\bibfield{author}{\bibinfo{person}{Hanxiu~'Hazel' Zhu}, \bibinfo{person}{Ruijia
+  Chen}, {and} \bibinfo{person}{Yuhang Zhao}.} \bibinfo{year}{2025}\natexlab{}.
+\newblock \bibinfo{title}{FocusView: Understanding and Customizing
+  Informational Video Watching Experiences for Viewers with ADHD}.
+\newblock
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.1145/3663547.3746386}
+\showDOI{\tempurl}
+\showeprint[arxiv]{2511.01248}~[cs.HC]
+
+
+\end{thebibliography}
