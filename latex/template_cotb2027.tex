@@ -303,7 +303,7 @@ real classrooms is in progress.
 %% OBRIGATORIO EM INGLES para todos os trabalhos, independentemente
 %% do idioma do artigo.
 %% =====================================================================
-\keywords{live captioning, programming education, accessibility,technical vocabulary, speech recognition, generative AI, privacy by design}
+\keywords{live captioning, education, accessibility,technical vocabulary, speech recognition, generative AI}
 
 \maketitle
 
@@ -321,13 +321,13 @@ real classrooms is in progress.
 %% =====================================================================
 \section{Introdução}
 
-Aulas de programação dependem da fala do professor: ele explica conceitos, narra o que digita e comenta erros enquanto a turma acompanha. Esse canal único não é igual para todos. A terminologia da área vem do inglês e surge, no meio de frases em português, com pronúncias variadas (commit, push, useState). Em um survey com 840 respostas de 86 países, \citet{Guo2018} mostrou que falantes não nativos de inglês enfrentam barreiras de comunicação técnica por escuta e fala, relatadas por 24\% dos respondentes não nativos. Para estudantes surdos o quadro é mais agudo: no GOLI, um estudante surdo de curso técnico em informática teve dificuldade com termos como "gateway", "chave primária" e "protocolo", e as intérpretes relataram que vários sinais da área não existem em Libras \cite{Santos2024}. Conceição et al. \cite{Conceição2026} acrescentam que o vocabulário da Computação deriva do inglês e traz ambiguidades ("nuvem", "campo", "terminal"), o que exige preparo prévio de professores e intérpretes.
+Aulas de programação dependem da fala do professor: ele explica conceitos, narra o que digita e comenta erros enquanto a turma acompanha. Esse canal único não é igual para todos. A terminologia da área vem do inglês e surge, no meio de frases em português, com pronúncias variadas (commit, push, useState). Em um survey com 840 respostas de 86 países, \citet{Guo2018} mostrou que falantes não nativos de inglês enfrentam barreiras de comunicação técnica por escuta e fala, relatadas por 24\% dos respondentes não nativos. Para estudantes surdos o quadro é mais agudo: no GOLI, um estudante surdo de curso técnico em informática teve dificuldade com termos como "gateway", "chave primária" e "protocolo", e as intérpretes relataram que vários sinais da área não existem em Libras \cite{SantosCOTB2024}. Conceição et al. \cite{Conceição2026} acrescentam que o vocabulário da Computação deriva do inglês e traz ambiguidades ("nuvem", "campo", "terminal"), o que exige preparo prévio de professores e intérpretes.
 
 Legendas ao vivo são a resposta mais direta e beneficiam o público em geral \cite{Gernsbacher2015}, mas sozinhas não bastam. Em sala, a leitura é mais lenta que a escuta, e estudantes surdos ou com deficiência auditiva ficam para trás, sobretudo quando a fala se alterna com referências visuais \cite{Lasecki2014}. O reconhecimento automático de fala (ASR) também tem dificuldade com vocabulário especializado, inclusive em contextos acadêmicos, o que motivou métodos que usam jargões ou slides como contexto \cite{Sinhamahapatra2025, Nguyen2024}.
 
 Destacar palavras-chave nas legendas é uma alternativa estudada. Usuários surdos ou com deficiência auditiva preferiram que de 5\% a 15\% das palavras fossem sublinhadas e, com 30 participantes, legendas com destaque foram avaliadas como mais fáceis de ler e acompanhar, com menor carga percebida \cite{Kafle2019}. Para aprendizes de língua (n = 49), o destaque sincronizado foi o preferido para aprender, mas distrativo demais para o uso cotidiano \cite{Draxler2023}. Marcar a última palavra lida melhorou em 14,6\% as notas de compreensão, contra 7,3\% com pausa das legendas, em estudos com 15 e 10 estudantes \cite{Lasecki2014}. Isso sugere destaque esparso e controle do ritmo pelo próprio estudante.
 
-Há ainda o silêncio da turma. Entre 417 universitários, mais da metade disse nunca perguntar nem responder em disciplinas grandes de ciências, e o medo de avaliação negativa foi o fator principal na decisão de responder \cite{Nadile2021}. Em outro levantamento, 41\% de 137 estudantes se disseram desconfortáveis para perguntar, e 93\% desses prefeririam o anonimato \cite{Montgomery2019}. O AskNow responde a isso com um modelo de linguagem: transcreve a aula e responde, durante a aula, às perguntas dos estudantes; em três disciplinas de computação (117 estudantes), reduziu o tempo percebido para resolver dúvidas \cite{Zhu2025}. As respostas são geradas ao vivo, e cada docente avaliou 100 respostas amostradas \cite{Zhu2025}.
+Há ainda o silêncio da turma. Entre 417 universitários, mais da metade disse nunca perguntar nem responder em disciplinas grandes de ciências, e o medo de avaliação negativa foi o fator principal na decisão de responder \cite{Nadile2021}. Em outro levantamento, 41\% de 137 estudantes se disseram desconfortáveis para perguntar, e 93\% desses prefeririam o anonimato \cite{Montgomery2019}. O AskNow responde a isso com um modelo de linguagem: transcreve a aula e responde, durante a aula, às perguntas dos estudantes; em três disciplinas de computação (117 estudantes), reduziu o tempo percebido para resolver dúvidas \cite{Liu2025}. As respostas são geradas ao vivo, e cada docente avaliou 100 respostas amostradas \cite{Liu2025}.
 
 Esses trabalhos atacam obstáculos isolados. Entre os que revisamos, nenhum reúne em um só sistema, em português, (i) legendas ao vivo com termos de programação destacados e corrigidos por dicionário, (ii) explicações curtas sob demanda, (iii) sinalização anônima de dúvidas devolvida ao professor só de forma agregada e (iv) material pós-aula revisado pelo professor.
 
@@ -339,11 +339,50 @@ Este artigo apresenta o EchoDev, que busca preencher essa lacuna. Suas contribui
 %% Apresente os conceitos fundamentais e/ou a revisao de trabalhos
 %% relacionados que sustentam a pesquisa.
 %% =====================================================================
-\section{Fundamentação Teórica}\label{sec:fundamentacao}
-[Texto da fundamentação teórica ou trabalhos relacionados...]
+\section{Fundamentação Teórica e Trabalhos Relacionados}\label{sec:fundamentacao}
 
-\subsection{[Subseção, se necessário]}
-[Texto...]
+Esta seção reúne os conceitos que orientam as decisões de projeto do EchoDev em cinco eixos: reconhecimento de fala com vocabulário técnico, apresentação da legenda, inclusão de estudantes surdos, uso de IA generativa no ensino e privacidade. A Tabela~\ref{tab:relacionados} compara o EchoDev com os trabalhos mais próximos.
+
+\subsection{Reconhecimento de fala e vocabulário de domínio}
+
+Modelos de reconhecimento automático de fala treinados em larga escala generalizam bem sem ajuste fino: o Whisper, treinado com 680 mil horas de áudio, aproxima-se da precisão e da robustez humanas em diversos conjuntos de teste \cite{Radford2023}. Termos de domínio, porém, continuam sendo um ponto fraco desses modelos, inclusive em palestras científicas \cite{Sinhamahapatra2025}. As soluções propostas atuam dentro do modelo: \citet{Sinhamahapatra2025} usam os slides da apresentação como contexto multimodal, e \citet{Nguyen2024} injetam uma lista de jargões na decodificação do Whisper, favorecendo as hipóteses que contêm esses termos. Ambas exigem acesso ao modelo. Quando o reconhecedor é uma caixa-preta, como a Web Speech API dos navegadores, resta corrigir o texto já transcrito com um léxico do domínio, caminho adotado pelo EchoDev (Seção~\ref{sec:metodologia}).
+
+\subsection{Apresentação da legenda e controle do ritmo}
+
+Os estudos discutidos na introdução apontam dois princípios: o destaque deve ser esparso \cite{Kafle2019, Draxler2023}, e o estudante deve controlar o ritmo da leitura \cite{Lasecki2014}. No EchoDev, o destaque é esparso por construção, pois só são marcados os termos do dicionário. O ganho do controle de ritmo, por sua vez, não é garantido. \citet{Novak2019} deram a 26 falantes de inglês como segunda língua controle fino da velocidade de áudios de aulas e conversas: 88,5\% desaceleraram o áudio em ao menos um dos três trechos em que podiam fazê-lo, com média de 11\% a mais de tempo, mas a compreensão medida não mudou de forma significativa. Por isso, o EchoDev oferece a releitura da legenda como recurso de acesso, e não como promessa de melhor desempenho.
+
+\subsection{Estudantes surdos e o vocabulário da Computação}
+
+Para muitos estudantes surdos usuários de Libras, o português escrito é uma barreira \cite{SantosCOTB2024}, o que limita o alcance de qualquer legenda. \citet{Boscarioli2015} relatam o caso de um aluno surdo de Ciência da Computação que não compreendia textos em português e cujo aprendizado dependia inteiramente da intérprete; sem formação na área, a intérprete deixou de distinguir conceitos próximos, como matriz e determinante. Os autores apontam ainda que o vocabulário da Libras é insuficiente para muitos conceitos científicos. Glossários com sinais-termo em Libras, como o GOLI \cite{SantosCOTB2024}, atacam esse problema fora da aula, e \citet{Conceição2026} mostram descompassos entre o que esses glossários propõem e o uso real em sala. O EchoDev não substitui a interpretação em Libras: para esse público, ele a complementa com o registro escrito dos termos e com o material pós-aula.
+
+\subsection{IA generativa no ensino de programação}
+
+Modelos de linguagem já produzem material didático de qualidade: em uma disciplina introdutória com cerca de mil estudantes, 954 deles avaliaram explicações de código geradas pelo GPT-3 como mais fáceis de entender e mais precisas que as escritas por colegas \cite{Leinonen2023}. Em sala, o AskNow usa um modelo de linguagem para responder perguntas ao vivo \cite{Liu2025}. No estudo formativo que originou o sistema, porém, parte dos 12 professores entrevistados questionou a precisão das respostas geradas, e eles pediram para poder revisar o conteúdo enviado aos estudantes \cite{Liu2025}. O EchoDev parte dessa demanda: a IA só prepara rascunhos depois da aula, e nada chega à turma sem aprovação do professor. O custo é abrir mão da resposta gerada na hora; durante a aula, as explicações vêm do dicionário, escrito e revisado com antecedência.
+
+\subsection{Privacidade de dados educacionais}
+
+A LGPD exige que o tratamento de dados pessoais se limite ao mínimo necessário para finalidades informadas ao titular (art. 6º, I e III), que o consentimento se refira a finalidades determinadas e possa ser revogado a qualquer momento (art. 8º, §§ 4º e 5º) e que dados de crianças e adolescentes sejam tratados em seu melhor interesse (art. 14) \cite{LGPD2018}. Esses princípios orientam três decisões descritas na Seção~\ref{sec:metodologia}: o consentimento pedido por finalidade e revogável, a retenção mínima (áudio não gravado e transcrição apagada em 24 horas) e o retorno ao professor apenas em forma agregada.
+
+\begin{table}[htb]
+  \caption{Comparação com trabalhos relacionados (\checkmark: atende; --: não atende ou não se aplica).}
+  \label{tab:relacionados}
+  \centering
+  \small
+  \begin{tabular}{lccccc}
+    \toprule
+    \textbf{Recurso} & \cite{Lasecki2014} & \cite{Kafle2019} & \cite{SantosCOTB2024} & \cite{Liu2025} & \textbf{EchoDev} \\
+    \midrule
+    Legenda da fala para o estudante & \checkmark & \checkmark & -- & -- & \checkmark \\
+    Destaque de palavras-chave       & --         & \checkmark & -- & -- & \checkmark \\
+    Correção de termos técnicos      & --         & --         & -- & -- & \checkmark \\
+    Explicação sob demanda           & --         & --         & \checkmark & \checkmark & \checkmark \\
+    Controle do ritmo de leitura     & \checkmark & --         & -- & -- & \checkmark \\
+    Retorno anônimo ao professor     & --         & --         & -- & \checkmark & \checkmark \\
+    IA revisada pelo professor       & --         & --         & -- & -- & \checkmark \\
+    Conteúdo em português            & --         & --         & \checkmark & -- & \checkmark \\
+    \bottomrule
+  \end{tabular}
+\end{table}
 
 
 %% =====================================================================

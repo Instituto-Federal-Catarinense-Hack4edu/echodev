@@ -1,13 +1,13 @@
 # Fdb version 4
-["bibtex template_cotb2027"] 1796214311.63033 "template_cotb2027.aux" "template_cotb2027.bbl" "template_cotb2027" 1796214651.79946 0
+["bibtex template_cotb2027"] 1796215546.6624 "template_cotb2027.aux" "template_cotb2027.bbl" "template_cotb2027" 1796215550.37788 0
   "./ACM-Reference-Format.bst" 1792531110 90332 18dc4e5c9b5c2ddd337e9f97727d04f1 ""
-  "./references.bib" 1796213132 7146 1a3deb7e3415f507ac0bb9d9154b909b ""
-  "template_cotb2027.aux" 1796214650 4205 f22ca61550b8b03a253b4fde1c3e4a68 "pdflatex"
+  "./references.bib" 1796215373 9083 067feee8d922ffbfd28c477988d00307 ""
+  "template_cotb2027.aux" 1796215549 6009 6845e13035d0f1f3e48ac02ac2b4d15f "pdflatex"
   (generated)
   "template_cotb2027.bbl"
   "template_cotb2027.blg"
   (rewritten before read)
-["pdflatex"] 1796214649.02078 "c:/Users/lipew/OneDrive/Área de Trabalho/Eu/Professor IFC/EchoDev/EchoDev - Documentação/latex/template_cotb2027.tex" "template_cotb2027.pdf" "template_cotb2027" 1796214651.80023 0
+["pdflatex"] 1796215547.11957 "c:/Users/lipew/OneDrive/Área de Trabalho/Eu/Professor IFC/EchoDev/EchoDev - Documentação/latex/template_cotb2027.tex" "template_cotb2027.pdf" "template_cotb2027" 1796215550.379 0
   "C:/Users/lipew/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1794019157 367745 a1870e4410326e83bd0f53363b3a2e38 ""
   "C:/Users/lipew/AppData/Local/MiKTeX/miktex/data/le/pdftex/pdflatex.fmt" 1790278414 13367062 4d089db947436431b3469681192ed89d ""
   "C:/Users/lipew/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/libertine/lbtn_25tcsq.enc" 1497089888 2921 8ca0eb0831f9bc5da080d3697cfe67bf ""
@@ -71,6 +71,7 @@
   "C:/Users/lipew/AppData/Local/Programs/MiKTeX/fonts/type1/public/newtx/LibertineMathMI7.pfb" 1736607166 36894 5faa3d8244e2228f0a366635240ed4d4 ""
   "C:/Users/lipew/AppData/Local/Programs/MiKTeX/fonts/type1/public/newtx/txexs.pfb" 1736607166 33424 8b2b99d9d7571201cc7eece13c492c55 ""
   "C:/Users/lipew/AppData/Local/Programs/MiKTeX/fonts/type1/public/newtx/txmiaX.pfb" 1736607166 65081 1217ccf27de85b7db49806ee29c16745 ""
+  "C:/Users/lipew/AppData/Local/Programs/MiKTeX/fonts/type1/public/newtx/txsym.pfb" 1736607166 44726 4b73c75a3c0ddaf1e8552a98de81766e ""
   "C:/Users/lipew/AppData/Local/Programs/MiKTeX/fonts/type1/public/newtx/txsys.pfb" 1736607166 45985 fd5f8adcc4f0e93e9a95469e12126723 ""
   "C:/Users/lipew/AppData/Local/Programs/MiKTeX/fonts/vf/public/libertine/LinBiolinumTB-tlf-t1.vf" 1732620847 1728 4ae633ddccb76ba8d0a0906a5e2e8fdf ""
   "C:/Users/lipew/AppData/Local/Programs/MiKTeX/fonts/vf/public/libertine/LinLibertineT-tlf-ot1.vf" 1732620847 968 633f2e9600614ced16b39ff258710cde ""
@@ -212,12 +213,12 @@
   "C:/Users/lipew/AppData/Local/Programs/MiKTeX/tex/latex/xkeyval/xkeyval.sty" 1656236919 4937 4ce600ce9bd4ec84d0250eb6892fcf4f ""
   "C:/Users/lipew/AppData/Local/Programs/MiKTeX/tex/latex/xstring/xstring.sty" 1693735632 123 a302f2c651a95033260db60e51527ae8 ""
   "acmart.cls" 1792531110 116808 d16edcadad392adbaa0bbd66f1fd5e3f ""
-  "c:/Users/lipew/OneDrive/Área de Trabalho/Eu/Professor IFC/EchoDev/EchoDev - Documentação/latex/template_cotb2027.tex" 1796214648 30871 0c2cbcab548114dcb3b29382aea0161c ""
+  "c:/Users/lipew/OneDrive/Área de Trabalho/Eu/Professor IFC/EchoDev/EchoDev - Documentação/latex/template_cotb2027.tex" 1796215545 36654 e9b8a55d682d22f029148a9284b95156 ""
   "figura_exemplo.png" 1792531110 29321 aa816aa8a8ffd73583a281dadcf82624 ""
-  "template_cotb2027.aux" 1796214650 4205 f22ca61550b8b03a253b4fde1c3e4a68 "pdflatex"
-  "template_cotb2027.bbl" 1796214311 10950 66ff417d9620f1e72bf3a38a4f308de6 "bibtex template_cotb2027"
-  "template_cotb2027.out" 1796214650 1669 5545aed800e520e9faba305ca45a7f0f "pdflatex"
-  "template_cotb2027.tex" 1796214648 30871 0c2cbcab548114dcb3b29382aea0161c ""
+  "template_cotb2027.aux" 1796215549 6009 6845e13035d0f1f3e48ac02ac2b4d15f "pdflatex"
+  "template_cotb2027.bbl" 1796215547 13501 8d57fcfa666e99504d6cb73f565162d0 "bibtex template_cotb2027"
+  "template_cotb2027.out" 1796215549 3133 0d78e7b2aea5eb2c216cdc7a09cfc797 "pdflatex"
+  "template_cotb2027.tex" 1796215545 36654 e9b8a55d682d22f029148a9284b95156 ""
   (generated)
   "template_cotb2027.aux"
   "template_cotb2027.log"
