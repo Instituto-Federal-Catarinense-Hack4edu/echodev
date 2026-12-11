@@ -1,0 +1,48 @@
+﻿Resumo (tempos em ms)
+Etapa;Frases;Mediana;Média;Percentil 95;Mínimo;Máximo
+Frase inteira (inclui a fala);32;3768;3699;5517;916;5620
+Fim da fala até a frase pronta;32;816;783;1016;418;1017
+Fila;32;0;0;0,1;0;0,1
+Corretor de termos;32;0,3;0,3;0,7;0;0,7
+Tradução para espanhol;32;30;33;43;15;130
+Gravação no banco;32;71;71;106;49;107
+Entrega ao vivo;32;81;81;111;53;120
+Frase pronta até o aluno;32;113;114;143;77;251
+Do fim da fala até o aluno;32;912;896;1103;536;1139
+Do começo da fala até o aluno;32;3882;3813;5631;994;5731
+Resumo, quiz e glossário pela IA;10664
+
+Frase a frase (tempos em ms)
+Frase;Hora;Origem;Palavras;Termos;Frase inteira (inclui a fala);Fim da fala até a frase pronta;Fila;Corretor de termos;Tradução para espanhol;Gravação no banco;Entrega ao vivo;Frase pronta até o aluno;Do fim da fala até o aluno;Do começo da fala até o aluno
+1;11:06:27;microfone (no computador);8;2;3818;816;0;0,7;130;107;120;251;1067;4069
+2;11:06:33;microfone (no computador);7;3;4117;617;0,1;0,3;32;90;97;129;746;4246
+3;11:06:38;microfone (no computador);7;1;3518;817;0;0,3;30;106;111;141;958;3660
+4;11:06:43;microfone (no computador);8;1;3719;719;0;0,7;32;98;102;135;854;3854
+5;11:06:49;microfone (no computador);9;2;4019;519;0;0,3;36;74;107;143;662;4163
+6;11:06:54;microfone (no computador);7;0;3320;719;0,1;0,3;30;55;61;91;811;3412
+7;11:06:59;microfone (no computador);8;0;3919;817;0;0,5;32;73;84;117;934;4035
+8;11:07:05;microfone (no computador);7;1;3718;418;0,1;0,3;37;77;81;118;536;3836
+9;11:07:13;microfone (no computador);10;2;5620;719;0,1;0,2;31;69;79;110;829;5731
+10;11:07:19;microfone (no computador);8;1;4017;816;0,1;0,3;29;64;71;101;916;4117
+11;11:07:26;microfone (no computador);11;1;4919;719;0;0,6;32;74;79;112;831;5031
+12;11:07:33;microfone (no computador);9;2;4718;818;0;0,1;33;82;86;119;937;4837
+13;11:07:40;microfone (no computador);10;0;4719;819;0;0,4;30;71;95;125;944;4844
+14;11:07:46;microfone (no computador);7;1;3818;817;0;0,2;29;55;63;92;910;3910
+15;11:07:52;microfone (no computador);11;1;5517;716;0;0,4;33;76;81;114;830;5631
+16;11:07:59;microfone (no computador);10;2;4317;817;0,1;0,1;36;81;86;122;939;4439
+17;11:08:06;microfone (no computador);13;2;5018;818;0;0,3;43;49;53;96;913;5114
+18;11:08:12;microfone (no computador);11;1;4816;716;0;0,4;36;66;80;116;832;4932
+19;11:08:20;microfone (no computador);2;0;2917;1016;0,1;0,2;20;56;66;87;1103;3003
+20;11:08:21;microfone (no computador);2;0;916;617;0;0;15;54;62;77;694;994
+21;11:08:24;microfone (no computador);5;2;1918;618;0;0,2;28;78;83;112;730;2030
+22;11:08:52;microfone (no computador);8;3;4420;916;0;0,2;35;70;93;128;1044;4548
+23;11:09:02;microfone (no computador);12;0;3618;818;0;0,3;27;57;65;92;910;3710
+24;11:09:06;microfone (no computador);9;0;2718;816;0;0,2;25;54;60;85;902;2803
+25;11:09:10;microfone (no computador);7;0;2615;814;0;0,5;31;91;104;135;950;2751
+26;11:09:14;microfone (no computador);10;0;3117;916;0,1;0,2;28;84;91;119;1035;3237
+27;11:09:19;microfone (no computador);9;0;3115;816;0,1;0,6;24;51;62;87;903;3201
+28;11:09:23;microfone (no computador);8;0;2417;917;0;0,2;24;51;57;81;998;2499
+29;11:09:28;microfone (no computador);8;0;3916;915;0;0,4;28;55;61;89;1004;4004
+30;11:09:34;microfone (no computador);10;0;3514;813;0,1;0,2;24;55;64;88;901;3602
+31;11:09:40;microfone (no computador);8;0;3116;1017;0,1;0,3;24;71;97;122;1139;3238
+32;11:09:44;microfone (no computador);8;0;2414;816;0;0,3;27;72;82;109;925;2523
